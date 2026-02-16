@@ -1,0 +1,21 @@
+.banner {
+  width: 400px;
+  height: 150px;
+  border: 2px solid black;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+#text {
+  position: absolute;
+  left: -300px;
+  top: 40px;
+  transition: left 1s ease;
+}
+
+#btn {
+  position: absolute;
+  bottom: 10px;
+  left: 150px;
+}
